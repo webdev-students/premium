@@ -4,7 +4,9 @@
   box-sizing: border-box;
   text-decoration: none;
 }
-
+body {
+  font-family: 'Inter', sans-serif;
+}
 header {
   background: #e4e7fd;
   display: flex;
